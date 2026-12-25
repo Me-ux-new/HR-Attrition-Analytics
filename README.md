@@ -113,4 +113,4 @@ HR-Attrition-Analytics/
 * \[x\] Unit Test Results & Defect Log (`docs/`)
 * \[x\] 5-Page PDF Summary Report (`docs/`)
 * \[x\] GitHub `README.md`
-* \[ \] Walkthrough Video (record and add link here if applicable)
+* \[x\] Walkthrough Video 
